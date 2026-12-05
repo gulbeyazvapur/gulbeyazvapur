@@ -56,7 +56,7 @@ I'm a final-year Computer Engineering student at Biruni University in Istanbul. 
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/gulbeyazvapur#contribution-graph">
+  <a href="https://github.com/gulbeyazvapur#js-contribution-activity">
     View my GitHub contributions
   </a>
 </p>

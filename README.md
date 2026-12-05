@@ -56,8 +56,8 @@ I'm a final-year Computer Engineering student at Biruni University in Istanbul. 
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/gulbeyazvapur">
-    <img width="95%" alt="GitHub contribution activity for Gülbeyaz Vapur" src="https://github-readme-activity-graph.vercel.app/graph?username=gulbeyazvapur&amp;bg_color=0f172a&amp;color=c4b5fd&amp;line=5eead4&amp;point=e2e8f0&amp;hide_border=true" />
+  <a href="https://github.com/gulbeyazvapur#contribution-graph">
+    View my GitHub contributions
   </a>
 </p>
 
